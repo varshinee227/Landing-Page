@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Paws & Hearts | Pet Adoption</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐾 Paws & Hearts</h1>
+    <p>Find your forever companion today</p>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#dogs">Dogs</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Adopt. Love. Care.</h2>
+    <p>Give a dog a loving home and gain a loyal friend for life.</p>
+    <a href="#dogs" class="btn">Meet Our Dogs</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Paws & Hearts is dedicated to rescuing and rehoming dogs. 
+       Our mission is to connect loving families with dogs in need.</p>
+</section>
+
+<section id="dogs">
+    <h2>Meet Our Dogs</h2>
+    <div class="dog-container">
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Dog 1">
+            <h3>Max</h3>
+            <p>Friendly Labrador who loves kids.</p>
+            <button onclick="selectDog('Max')">Adopt</button>
+        </div>
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Dog 2">
+            <h3>Luna</h3>
+            <p>Energetic and playful companion.</p>
+            <button onclick="selectDog('Luna')">Adopt</button>
+        </div>
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1" alt="Dog 3">
+            <h3>Charlie</h3>
+            <p>Calm and loving golden retriever.</p>
+            <button onclick="selectDog('Charlie')">Adopt</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Adoption Form</h2>
+    <form id="adoptionForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea placeholder="Your Address" required></textarea>
+
+        <select id="dogSelect" required>
+            <option value="">Select Dog</option>
+            <option value="Max">Max</option>
+            <option value="Luna">Luna</option>
+            <option value="Charlie">Charlie</option>
+        </select>
+
+        <button type="submit">Submit Adoption Request</button>
+    </form>
+
+    <div id="message"></div>
+</section>
+
+<footer>
+    <p>© 2026 Paws & Hearts | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
